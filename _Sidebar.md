@@ -21,5 +21,6 @@
 
 - [Common Issues](Common-Issues)
 - [Toolchain & Debugging Help](Toolchain-and-Debugging)
+- [Setting up Serial monitor](Serial-connection)
 - [Frequently Asked Questions](FAQ)
 - [References and Resources](References-and-Resources)
