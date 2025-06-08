@@ -1,4 +1,4 @@
-# Welcome to the embedded-onboarding wiki!
+# Welcome to the onboarding wiki!
 
 This is a landing page that explains everything else here and in the files themselves.
 
