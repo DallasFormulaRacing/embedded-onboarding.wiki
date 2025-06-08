@@ -2,7 +2,7 @@
 ## [Home](Home)
 
 
-- [Development Environment Setup](Development-Environment-Setup)
+## [Development Environment Setup](Development-Environment-Setup)
 - [CLion](CLion-Setup)
 - [VS Code](VS-Code-Setup)
 - [Nvim](Nvim-for-embedded)
