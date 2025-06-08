@@ -7,7 +7,7 @@
 - [VS Code](VS-Code-Setup)
 - [Nvim](Nvim-for-embedded)
 
----
+
 
 ## Workflow & Contribution
 
@@ -15,7 +15,7 @@
 - [Submission Guidelines](Submission-Guidelines)
 - [Contributing Guidelines](Contributing-Guidelines)
 
----
+
 
 ## Troubleshooting & Support
 
