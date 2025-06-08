@@ -1,12 +1,11 @@
-[Home](Home)
-## Orientation
+
+## [Home](Home)
 
 
 - [Development Environment Setup](Development-Environment-Setup)
-- [IDE Setup Guides](IDE-Setup-Guides)
-  - [CLion](CLion-Setup)
-  - [VS Code](VS-Code-Setup)
-  - [Nvim](Nvim-for-embedded)
+- [CLion](CLion-Setup)
+- [VS Code](VS-Code-Setup)
+- [Nvim](Nvim-for-embedded)
 
 ---
 
