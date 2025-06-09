@@ -1,1 +1,1 @@
-[Author's GitHub](https://github.com/wxkim) • [Back to Code](https://github.com/DallasFormulaRacing/embedded-onboarding) • [Open an issue](https://github.com/DallasFormulaRacing/embedded-onboarding/issues) • [FAQ](FAQ) • [Team Website](https://dallasformularacing.com/)
+[Back to Code](https://github.com/DallasFormulaRacing/embedded-onboarding) • [Open an issue](https://github.com/DallasFormulaRacing/embedded-onboarding/issues) • [FAQ](FAQ) • [Team Website](https://dallasformularacing.com/) • [Author's GitHub](https://github.com/wxkim) 
