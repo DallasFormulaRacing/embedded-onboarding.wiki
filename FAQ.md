@@ -7,10 +7,10 @@ Welcome to the FAQ! This page addresses common questions and problems encountere
 ##  Getting Started
 
 ###  Q: Do I need an STM32 board to start?
-**A:** No, most sections can be completed without hardware. Youll only need an STM32 board for Section 05 and Section 06. You can still read and learn the concepts beforehand.
+**A:** No. This onboarding stresses the basics of embedded software. Most sections can be completed without hardware. You'll only need an STM32 board towards the end of the whole tutorial. You can, of course, still read and learn the concepts beforehand.
 
 ###  Q: Do I have to use STM32CubeIDE?
-**A:** Not at all. You're free to use CLion, VS Code, or any text editor + terminal workflow. See the [IDE Setup Guides](IDE-Setup-Guides) section for alternatives.
+**A:** Not at all. You're free to use CLion, VS Code, or any text editor + terminal workflow. See the [IDE Setup Guides](IDE-Setup-Guides) section for alternatives. Note that many STM projects start with configuring the IOC (pinout), which requires using CubeMX.
 
 
 
