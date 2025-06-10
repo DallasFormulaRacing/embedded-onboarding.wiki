@@ -1,4 +1,4 @@
-# Here are some tried alternatives for embedded development environments. 
+# Some tried alternatives for embedded development environments. 
 
 Switching off of STM32CubeIDE is recommended due to its (lack of) speed, terrible UI, and other complaints (It's an eclipse wrapper).  
 
