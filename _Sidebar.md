@@ -2,7 +2,7 @@
 - [Frequently Asked Questions](FAQ)
 - [Linux Environment](Linux-Environment)
 
-## [Development Environment Setup](Development-Environment-Setup)
+## [Development](Development-Environment-Setup)
 - [CLion](CLion-Setup)
 - [VS Code](VS-Code-Setup)
 - [Nvim](Nvim-for-embedded)
