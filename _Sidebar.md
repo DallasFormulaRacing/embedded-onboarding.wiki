@@ -1,6 +1,6 @@
 ## [Home](Home)
 - [Frequently Asked Questions](FAQ)
-- [Linux Environment](Linux-Environment)
+- [Environment](Nix-Environment)
 
 ## [Development](Development-Environment-Setup)
 - [CLion](CLion-Setup)
