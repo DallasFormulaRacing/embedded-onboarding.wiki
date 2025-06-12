@@ -1,8 +1,10 @@
+# About POSIX-compatible environments.
+
+[Skip to setup procedure by clicking here](DEnvironment#Procedure)
+
 ##  Why a POSIX-Compatible Environment Matters
 
 Modern software development  especially in systems programming often assumes a **POSIX-compatible** or **UNIX-like environment**. This page explains why such an environment is important, what it enables, and how it affects your ability to follow this tutorial or contribute effectively.
-
-
 
 ###  What Is a POSIX-Compatible Environment?
 
@@ -60,11 +62,12 @@ We provide [instructions here](Linux-Environment) to help you get started.
 * **Community Standards**  Aligned with most open-source development workflows
 
 
-
 ###  Summary
 
 A POSIX-compatible environment is a requirement for this project. It ensures that you can build, run, and contribute using tools and practices consistent with the broader open-source and systems development community.
 
 If you're not currently working in such an environment, I recommend setting one up before proceeding.
+
+# Procedure
 
 
