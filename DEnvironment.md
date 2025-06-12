@@ -1,0 +1,70 @@
+##  Why a POSIX-Compatible Environment Matters
+
+Modern software development  especially in systems programming often assumes a **POSIX-compatible** or **UNIX-like environment**. This page explains why such an environment is important, what it enables, and how it affects your ability to follow this tutorial or contribute effectively.
+
+
+
+###  What Is a POSIX-Compatible Environment?
+
+**POSIX** (Portable Operating System Interface) is a standardized set of operating system interfaces defined by the IEEE. A **POSIX-compatible environment** refers to systems that support these standards  primarily around:
+
+* Command-line utilities (`cp`, `grep`, `sed`, `make`, etc.)
+* Shell behavior (`sh`, `bash`, `zsh`)
+* File system conventions and permissions
+* Process control and system calls
+
+Examples include:
+
+* **macOS** (officially UNIX-certified)
+* **Linux distributions** (Ubuntu, Debian, Arch, Fedora, etc.)
+* **BSD variants** (FreeBSD, OpenBSD)
+
+---
+
+###  Why It Matters in This Project
+
+This project relies on a POSIX-compatible environment for several reasons:
+
+| Feature           | POSIX Dependency                                         |
+| ----------------- | -------------------------------------------------------- |
+| **Build system**  | Assumes `make`, `gcc/clang`, and shell scripting         |
+| **CLI tools**     | Uses standard POSIX utilities (`ls`, `rm`, `find`, etc.) |
+| **Scripts**       | Written for `bash` or `sh`, not Windows PowerShell       |
+| **Permissions**   | Depends on UNIX-style file and execution permissions     |
+| **Path handling** | Assumes forward-slash paths (`/`) and case sensitivity   |
+
+Attempting to run this tutorial in a non-POSIX system (such as native Windows 11) may lead to:
+
+* Incompatible shell syntax
+* Missing or misbehaving tools
+* Broken scripts or build errors
+* Difficulty following along with examples
+
+
+###  What Windows Users Can Do
+
+If you're on Windows, you still have several options to set up a compatible environment:
+
+* **WSL (Windows Subsystem for Linux)**  A native Linux experience inside Windows.
+* **Virtual Machine**  Run a full Linux distro using VirtualBox or VMware.
+* **Dual Boot**  Install Linux alongside Windows and select at startup.
+
+We provide [instructions here](Linux-Environment) to help you get started.
+
+
+###  Benefits of Using a POSIX-Compatible Environment
+
+* **Consistency**  Same behavior across macOS, Linux, and BSD
+* **Portability**  Scripts and tools "just work" across systems
+* **Productivity**  Access to rich command-line tools and automations
+* **Community Standards**  Aligned with most open-source development workflows
+
+
+
+###  Summary
+
+A POSIX-compatible environment is a requirement for this project. It ensures that you can build, run, and contribute using tools and practices consistent with the broader open-source and systems development community.
+
+If you're not currently working in such an environment, I recommend setting one up before proceeding.
+
+

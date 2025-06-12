@@ -1,1 +1,0 @@
-# POSIX Compliant Working Environment 
