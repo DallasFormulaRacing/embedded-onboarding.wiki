@@ -1,4 +1,3 @@
-
 ## [Home](Home)
 - [Frequently Asked Questions](FAQ)
 - [Linux Environment](Linux Environment)
@@ -14,8 +13,6 @@
 - [Submission Guidelines](Submission-Guidelines)
 - [Contributing Guidelines](Contributing-Guidelines)
 
-
-
 ## Troubleshooting & Support
 
 - [Common Issues](Common-Issues)
@@ -23,3 +20,5 @@
 - [Setting up Serial monitor](Serial-connection)
 - [References and Resources](References-and-Resources)
 - [Glossary](Glossary-of-terms)
+
+
