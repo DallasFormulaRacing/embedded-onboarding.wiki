@@ -51,23 +51,26 @@ If you're on Windows, you still have several options to set up a compatible envi
 * **Virtual Machine**  Run a full Linux distro using VirtualBox or VMware.
 * **Dual Boot**  Install Linux alongside Windows and select at startup.
 
-We provide [instructions here](Linux-Environment) to help you get started.
+Instructions are provided below
 
 
-###  Benefits of Using a POSIX-Compatible Environment
+###  TLDR Summary
 
 * **Consistency**  Same behavior across macOS, Linux, and BSD
 * **Portability**  Scripts and tools "just work" across systems
 * **Productivity**  Access to rich command-line tools and automations
-* **Community Standards**  Aligned with most open-source development workflows
-
-
-###  Summary
 
 A POSIX-compatible environment is a requirement for this project. It ensures that you can build, run, and contribute using tools and practices consistent with the broader open-source and systems development community.
 
-If you're not currently working in such an environment, I recommend setting one up before proceeding.
+If you're not currently working in such an environment, either you can set it up using the instructions below or use translated Window commands using MinGW64 packages and MSYS2, but this has historically been much of a hassle to set up and there are still unsolved issues with this. 
 
 # Procedure
+
+## Method 1: Windows Subsystem for Linux (WSL) – Provides a native Linux environment on Windows. Suitable for most development workflows.
+
+## Method 2. Virtual Machine (VM) – Run a Linux distribution using software such as VirtualBox or VMware.
+
+## Method 3. Dual Boot Setup – Install Linux alongside Windows and choose your operating system at startup.
+
 
 
