@@ -2,7 +2,7 @@
 - [Frequently Asked Questions](FAQ)
 - [Environment](Nix-Environment)
 
-## [Development](Development-Environment-Setup)
+## [Development](Code-Editors)
 - [CLion](CLion-Setup)
 - [VS Code](VS-Code-Setup)
 - [Nvim](Nvim-for-embedded)
