@@ -1,3 +1,4 @@
+> Unfinished
 # About POSIX-compatible environments.
 
 [Skip to setup procedure by clicking here](DEnvironment#Procedure)
@@ -66,11 +67,21 @@ If you're not currently working in such an environment, either you can set it up
 
 # Procedure
 
-## Method 1: Windows Subsystem for Linux (WSL) – Provides a native Linux environment on Windows. Suitable for most development workflows.
+## Method 1. Dual Boot Setup – Easiest, most recommended
+1. Pick a Linux distribution. I recommend Ubuntu 22.04 LTS as it is the very similar to windows graphics and interface wise, with long term support and stability.
 
-## Method 2. Virtual Machine (VM) – Run a Linux distribution using software such as VirtualBox or VMware.
+2. Follow these [instructions](https://help.ubuntu.com/community/WindowsDualBoot) to begin Dual Boot. 
 
-## Method 3. Dual Boot Setup – Install Linux alongside Windows and choose your operating system at startup.
+## Method 2: Windows Subsystem for Linux (WSL) – 
+
+1. Setup WSL.
+2. 
+
+## Method 3. Virtual Machine (VM) – 
+
+1. Download a VM software and choose to emulate
+
+
 
 
 
