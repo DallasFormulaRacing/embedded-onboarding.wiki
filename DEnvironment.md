@@ -1,7 +1,7 @@
 > Unfinished
 # About POSIX-compatible environments.
 
-[Skip to setup procedure by clicking here](DEnvironment#Procedure)
+[Skip to setup procedure](DEnvironment#Procedure)
 
 ##  Why a POSIX-Compatible Environment Matters
 
